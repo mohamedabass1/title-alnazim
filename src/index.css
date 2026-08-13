@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Tajawal", system-ui, -apple-system, sans-serif;
+
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-secondary: var(--color-secondary);
+  --color-accent: var(--color-accent);
+  --color-accent-hover: var(--color-accent-hover);
+
+  --color-background: var(--color-background);
+  --color-surface: var(--color-surface);
+  --color-surface-hover: var(--color-surface-hover);
+
+  --color-text: var(--color-text);
+  --color-muted: var(--color-muted);
+  --color-border: var(--color-border);
+}
+
+:root {
+  --color-primary: #2b1b16;
+  --color-primary-hover: #1e120e;
+  --color-secondary: #6f4632;
+  --color-accent: #b07a4f;
+  --color-accent-hover: #98653c;
+
+  --color-background: #f7f1e8;
+  --color-surface: #fffdf9;
+  --color-surface-hover: #f2e8dc;
+
+  --color-text: #241815;
+  --color-muted: #756b63;
+  --color-border: #e4d8cc;
+}
+
+[data-theme="dark"] {
+  --color-primary: #3e2820;
+  --color-primary-hover: #4f3429;
+  --color-secondary: #8c5a43;
+  --color-accent: #c28a5e;
+  --color-accent-hover: #d49b6f;
+
+  --color-background: #17110f;
+  --color-surface: #211714;
+  --color-surface-hover: #2e201b;
+
+  --color-text: #f4ede5;
+  --color-muted: #c5b8ae;
+  --color-border: #43332b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Tajawal", sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  overflow-x: hidden;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
